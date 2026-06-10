@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Notes</title>
+    <link rel="stylesheet" href="NotesApp.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <div class="page">
+      <div class="container">
+        <h1>Notes</h1>
+        <div class="field">
+          <input
+            id="note"
+            name="note"
+            type="text"
+            placeholder="Enter note"
+            pattern="[A-Za-zа-яА-Я0-9]+"
+          />
+          <button id="add">Add</button>
+        </div>
+
+        <div class="field">
+          <input
+            id="search"
+            name="search"
+            type="text"
+            placeholder="Search note"
+            pattern="[A-Za-zа-яА-Я0-9]+"
+          />
+        </div>
+
+        <ul class="notes-list"></ul>
+        <p id="counter">No notes yet</p>
+      </div>
+    </div>
+    <script src="NotesApp.js"></script>
+  </body>
+</html>
